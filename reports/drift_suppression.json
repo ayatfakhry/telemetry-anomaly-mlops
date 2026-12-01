@@ -1,0 +1,74 @@
+{
+ "ewma": {
+  "all_alarms": {
+   "tp": 63,
+   "fp": 34,
+   "fn": 41,
+   "precision": 0.6495,
+   "recall": 0.6058,
+   "f1": 0.6269
+  },
+  "drifted_alarms_suppressed": {
+   "tp": 26,
+   "fp": 9,
+   "fn": 78,
+   "precision": 0.7429,
+   "recall": 0.25,
+   "f1": 0.3741
+  }
+ },
+ "forecast-ridge": {
+  "all_alarms": {
+   "tp": 72,
+   "fp": 71,
+   "fn": 32,
+   "precision": 0.5035,
+   "recall": 0.6923,
+   "f1": 0.583
+  },
+  "drifted_alarms_suppressed": {
+   "tp": 33,
+   "fp": 28,
+   "fn": 71,
+   "precision": 0.541,
+   "recall": 0.3173,
+   "f1": 0.4
+  }
+ },
+ "ensemble": {
+  "all_alarms": {
+   "tp": 66,
+   "fp": 63,
+   "fn": 38,
+   "precision": 0.5116,
+   "recall": 0.6346,
+   "f1": 0.5665
+  },
+  "drifted_alarms_suppressed": {
+   "tp": 26,
+   "fp": 22,
+   "fn": 78,
+   "precision": 0.5417,
+   "recall": 0.25,
+   "f1": 0.3421
+  }
+ },
+ "forecast-hgb": {
+  "all_alarms": {
+   "tp": 73,
+   "fp": 104,
+   "fn": 31,
+   "precision": 0.4124,
+   "recall": 0.7019,
+   "f1": 0.5196
+  },
+  "drifted_alarms_suppressed": {
+   "tp": 34,
+   "fp": 32,
+   "fn": 70,
+   "precision": 0.5152,
+   "recall": 0.3269,
+   "f1": 0.4
+  }
+ }
+}

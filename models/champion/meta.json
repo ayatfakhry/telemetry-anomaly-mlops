@@ -1,0 +1,26 @@
+{
+ "telwatch_version": "0.1.0",
+ "detector": "forecast-hgb",
+ "channels": 82,
+ "seed": 0,
+ "threshold_config": {
+  "smooth_span": 35,
+  "history": 2100,
+  "block": 250,
+  "z_min": 2.5,
+  "z_max": 12.0,
+  "z_step": 0.5,
+  "min_drop": 0.13,
+  "min_run": 3,
+  "merge_gap": 10
+ },
+ "val_injected_f1": 0.50423,
+ "val_injected_f05": 0.674819,
+ "val_injected_precision": 0.871345,
+ "val_injected_recall": 0.354762,
+ "val_alarm_rate": 0.009935,
+ "val_alarm_runs_per_channel": 1.345679,
+ "train_seconds": 96.047406,
+ "registry_version": 5,
+ "run_id": "8c600d82ac134fb0a41747e40534fecb"
+}

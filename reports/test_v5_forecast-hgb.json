@@ -1,0 +1,694 @@
+{
+ "event": {
+  "tp": 73,
+  "fp": 104,
+  "fn": 31,
+  "precision": 0.4124,
+  "recall": 0.7019,
+  "f1": 0.5196
+ },
+ "point": {
+  "tp": 4421,
+  "fp": 1550,
+  "fn": 59267,
+  "precision": 0.7404,
+  "recall": 0.0694,
+  "f1": 0.1269
+ },
+ "point_adjusted": {
+  "tp": 59420,
+  "fp": 1550,
+  "fn": 4268,
+  "precision": 0.9746,
+  "recall": 0.933,
+  "f1": 0.9533
+ },
+ "by_spacecraft": {
+  "SMAP": {
+   "tp": 52,
+   "fp": 82,
+   "fn": 16,
+   "precision": 0.3881,
+   "recall": 0.7647,
+   "f1": 0.5149
+  },
+  "MSL": {
+   "tp": 21,
+   "fp": 22,
+   "fn": 15,
+   "precision": 0.4884,
+   "recall": 0.5833,
+   "f1": 0.5316
+  }
+ },
+ "channels": {
+  "P-1": {
+   "spacecraft": "SMAP",
+   "true": 3,
+   "pred": 7,
+   "tp": 2,
+   "fp": 4,
+   "fn": 1
+  },
+  "S-1": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 2,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "E-1": {
+   "spacecraft": "SMAP",
+   "true": 2,
+   "pred": 5,
+   "tp": 2,
+   "fp": 2,
+   "fn": 0
+  },
+  "E-2": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "E-3": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 2,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "E-4": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 13,
+   "tp": 1,
+   "fp": 2,
+   "fn": 0
+  },
+  "E-5": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "E-6": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 4,
+   "tp": 1,
+   "fp": 3,
+   "fn": 0
+  },
+  "E-7": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 4,
+   "tp": 1,
+   "fp": 1,
+   "fn": 0
+  },
+  "E-8": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "E-9": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 13,
+   "tp": 0,
+   "fp": 13,
+   "fn": 1
+  },
+  "E-10": {
+   "spacecraft": "SMAP",
+   "true": 2,
+   "pred": 7,
+   "tp": 1,
+   "fp": 5,
+   "fn": 1
+  },
+  "E-11": {
+   "spacecraft": "SMAP",
+   "true": 2,
+   "pred": 7,
+   "tp": 1,
+   "fp": 6,
+   "fn": 1
+  },
+  "E-12": {
+   "spacecraft": "SMAP",
+   "true": 2,
+   "pred": 9,
+   "tp": 2,
+   "fp": 4,
+   "fn": 0
+  },
+  "E-13": {
+   "spacecraft": "SMAP",
+   "true": 3,
+   "pred": 7,
+   "tp": 0,
+   "fp": 7,
+   "fn": 3
+  },
+  "A-1": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "D-1": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 3,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "P-2": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 4,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "P-3": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 4,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "D-2": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 2,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "D-3": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 4,
+   "tp": 1,
+   "fp": 1,
+   "fn": 0
+  },
+  "D-4": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 5,
+   "tp": 1,
+   "fp": 2,
+   "fn": 0
+  },
+  "A-2": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 1,
+   "tp": 0,
+   "fp": 1,
+   "fn": 1
+  },
+  "A-3": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 4,
+   "tp": 1,
+   "fp": 2,
+   "fn": 0
+  },
+  "A-4": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 1,
+   "tp": 0,
+   "fp": 1,
+   "fn": 1
+  },
+  "G-1": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 15,
+   "tp": 0,
+   "fp": 15,
+   "fn": 1
+  },
+  "G-2": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "D-5": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 0,
+   "tp": 0,
+   "fp": 0,
+   "fn": 1
+  },
+  "D-6": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "D-7": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 2,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "F-1": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 1,
+   "tp": 0,
+   "fp": 1,
+   "fn": 1
+  },
+  "P-4": {
+   "spacecraft": "SMAP",
+   "true": 3,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 2
+  },
+  "G-3": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 5,
+   "tp": 1,
+   "fp": 4,
+   "fn": 0
+  },
+  "T-1": {
+   "spacecraft": "SMAP",
+   "true": 2,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 1
+  },
+  "T-2": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "D-8": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "D-9": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "F-2": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 2,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "G-4": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "T-3": {
+   "spacecraft": "SMAP",
+   "true": 2,
+   "pred": 2,
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  "D-11": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 3,
+   "tp": 1,
+   "fp": 2,
+   "fn": 0
+  },
+  "D-12": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 2,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "B-1": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "G-6": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "G-7": {
+   "spacecraft": "SMAP",
+   "true": 3,
+   "pred": 4,
+   "tp": 3,
+   "fp": 1,
+   "fn": 0
+  },
+  "P-7": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 2,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "R-1": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "A-5": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "A-6": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 1,
+   "tp": 0,
+   "fp": 1,
+   "fn": 1
+  },
+  "A-7": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 7,
+   "tp": 1,
+   "fp": 3,
+   "fn": 0
+  },
+  "D-13": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "A-8": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 5,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "A-9": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 3,
+   "tp": 1,
+   "fp": 1,
+   "fn": 0
+  },
+  "F-3": {
+   "spacecraft": "SMAP",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "M-6": {
+   "spacecraft": "MSL",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "M-1": {
+   "spacecraft": "MSL",
+   "true": 1,
+   "pred": 2,
+   "tp": 0,
+   "fp": 2,
+   "fn": 1
+  },
+  "M-2": {
+   "spacecraft": "MSL",
+   "true": 1,
+   "pred": 2,
+   "tp": 1,
+   "fp": 1,
+   "fn": 0
+  },
+  "S-2": {
+   "spacecraft": "MSL",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "P-10": {
+   "spacecraft": "MSL",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "T-4": {
+   "spacecraft": "MSL",
+   "true": 1,
+   "pred": 1,
+   "tp": 0,
+   "fp": 1,
+   "fn": 1
+  },
+  "T-5": {
+   "spacecraft": "MSL",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "F-7": {
+   "spacecraft": "MSL",
+   "true": 3,
+   "pred": 4,
+   "tp": 3,
+   "fp": 1,
+   "fn": 0
+  },
+  "M-3": {
+   "spacecraft": "MSL",
+   "true": 1,
+   "pred": 2,
+   "tp": 1,
+   "fp": 1,
+   "fn": 0
+  },
+  "M-4": {
+   "spacecraft": "MSL",
+   "true": 1,
+   "pred": 3,
+   "tp": 1,
+   "fp": 2,
+   "fn": 0
+  },
+  "M-5": {
+   "spacecraft": "MSL",
+   "true": 1,
+   "pred": 2,
+   "tp": 0,
+   "fp": 2,
+   "fn": 1
+  },
+  "P-15": {
+   "spacecraft": "MSL",
+   "true": 1,
+   "pred": 1,
+   "tp": 0,
+   "fp": 1,
+   "fn": 1
+  },
+  "C-1": {
+   "spacecraft": "MSL",
+   "true": 2,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 1
+  },
+  "C-2": {
+   "spacecraft": "MSL",
+   "true": 2,
+   "pred": 1,
+   "tp": 0,
+   "fp": 1,
+   "fn": 2
+  },
+  "T-12": {
+   "spacecraft": "MSL",
+   "true": 1,
+   "pred": 5,
+   "tp": 1,
+   "fp": 4,
+   "fn": 0
+  },
+  "T-13": {
+   "spacecraft": "MSL",
+   "true": 2,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 1
+  },
+  "F-4": {
+   "spacecraft": "MSL",
+   "true": 1,
+   "pred": 2,
+   "tp": 0,
+   "fp": 2,
+   "fn": 1
+  },
+  "F-5": {
+   "spacecraft": "MSL",
+   "true": 1,
+   "pred": 3,
+   "tp": 1,
+   "fp": 2,
+   "fn": 0
+  },
+  "D-14": {
+   "spacecraft": "MSL",
+   "true": 2,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 1
+  },
+  "T-9": {
+   "spacecraft": "MSL",
+   "true": 2,
+   "pred": 0,
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  "P-14": {
+   "spacecraft": "MSL",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "T-8": {
+   "spacecraft": "MSL",
+   "true": 2,
+   "pred": 0,
+   "tp": 0,
+   "fp": 0,
+   "fn": 2
+  },
+  "P-11": {
+   "spacecraft": "MSL",
+   "true": 2,
+   "pred": 2,
+   "tp": 1,
+   "fp": 0,
+   "fn": 1
+  },
+  "D-15": {
+   "spacecraft": "MSL",
+   "true": 1,
+   "pred": 3,
+   "tp": 1,
+   "fp": 1,
+   "fn": 0
+  },
+  "D-16": {
+   "spacecraft": "MSL",
+   "true": 1,
+   "pred": 3,
+   "tp": 1,
+   "fp": 1,
+   "fn": 0
+  },
+  "M-7": {
+   "spacecraft": "MSL",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  "F-8": {
+   "spacecraft": "MSL",
+   "true": 1,
+   "pred": 1,
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  }
+ }
+}
