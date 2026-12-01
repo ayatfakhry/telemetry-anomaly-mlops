@@ -1,0 +1,15 @@
+fastapi==0.162.5
+httpx==0.28.1
+joblib==1.6.0
+matplotlib==3.10.9
+mlflow==3.18.0
+numpy==2.2.6
+pandas==2.3.3
+prometheus_client==0.26.0
+pyarrow==25.0.1
+pydantic==2.14.4
+pydantic_core==2.50.5
+scikit-learn==1.7.2
+scipy==1.15.3
+starlette==1.7.0
+uvicorn==0.54.0

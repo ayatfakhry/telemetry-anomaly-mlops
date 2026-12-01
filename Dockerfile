@@ -3,9 +3,9 @@ FROM python:3.11-slim
 ENV PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1
 WORKDIR /app
 
-COPY pyproject.toml README.md ./
+COPY pyproject.toml README.md constraints.txt ./
 COPY src ./src
-RUN pip install .
+RUN pip install -c constraints.txt .
 
 COPY models/champion ./models/champion
 ENV TELWATCH_MODEL_DIR=/app/models/champion
